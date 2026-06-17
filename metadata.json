@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Post Generator",
+  "description": "An AI-powered application that generates high-engaging social media posts, platform-specific captions, and tailored hashtags from text and image inputs with interactive platform mockups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
